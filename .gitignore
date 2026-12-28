@@ -1,0 +1,22 @@
+# Local environment
+.env
+.env.*
+!.env.example
+.venv/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data files
+/data/raw/*
+!/data/raw/.gitkeep
+/data/intermediate/*
+!/data/intermediate/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# OS metadata
+.DS_Store
+Thumbs.db
